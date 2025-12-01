@@ -1,8 +1,8 @@
-📘 Personal Database Application — Online Course Enrollment System
+✨ Personal Database Application — Online Course Enrollment System
 
 A full Python + MySQL project demonstrating data engineering, database design, and administrative system development.
 
-🧠 Overview
+📌 Overview
 
 This project implements a complete Online Course Enrollment System, built as part of my MSc in Applied Artificial Intelligence & Data Science.
 
@@ -16,66 +16,65 @@ A Python-based Admin Tool for managing the system
 
 SQL scripts for creating and loading the entire database
 
-This project demonstrates my ability to work with:
+📌 This project demonstrates my ability to work with:
 
-🗃️ Database schema design
+ Database schema design
 
-🧱 Relational modeling (PKs, FKs, composite keys)
+ Relational modeling (PKs, FKs, composite keys)
 
-🧪 Data generation for large datasets
+ Data generation for large datasets
 
-🐍 Python database applications
+ Python database applications
 
-🔗 SQL joins, updates, deletes, and aggregations
+ SQL joins, SQL queries for CRUD operations and aggregations
 
-📊 Data validation and constraints
+ Data validation and constraints
 
-🗂️ Database Schema
+📌 Database Schema
 
 The database models a university enrollment system with the following relations:
 
-Students
-student_id (PK)
-first_name
-last_name
-email
-major
+Students:
+student_id (PK),
+first_name,
+last_name,
+email,
+major,
 date_of_birth
 
-Courses
-course_id (PK)
-title
-credit
-instructor_id (FK)
+Courses:
+course_id (PK),
+title,
+credit,
+instructor_id (FK),
 department_id (FK)
 
-Enrollment_Records
+Enrollment_Records:
 
-Composite primary key:
-
-(PK) student_id
-(PK) course_id
-enrollment_date
-semester
+Composite primary key
+((PK) student_id,
+(PK) course_id),
+enrollment_date,
+semester,
 final_grade
 
-Instructors
-instructor_id (PK)
-first_name
-last_name
-email
+Instructors:
+instructor_id (PK),
+first_name,
+last_name,
+email,
 department_id (FK)
 
-Departments
-department_id (PK)
-name
+Departments:
+department_id (PK),
+name,
 office_location
 
 
 The schema is implemented in:
-📄 sql/course_enrollment_tables.sql
+ sql/course_enrollment_tables.sql
 
-📊 Dataset Generation (Python)
+ Dataset Generation (Python)
 
 Python was used to generate realistic synthetic data for all tables:
 
@@ -89,13 +88,9 @@ Enrollment_Records	49,917
 Data generation respects foreign key constraints in the correct order:
 
 Students
-
 Departments
-
 Instructors
-
 Courses
-
 Enrollment_Records
 
 📁 Data Generators
@@ -119,7 +114,7 @@ course_enrollment_generated_data.py
 
 Output CSV files are available in the data/ folder.
 
-🗄️ SQL Scripts
+📌 SQL Scripts
 1️⃣ Create the Database Structure
 sql/course_enrollment_tables.sql
 
@@ -146,11 +141,11 @@ Loads all CSV-generated datasets into MySQL using:
 
 LOAD DATA LOCAL INFILE ...
 
-🖥️ Admin Tool (Python)
+📌️ Admin Tool (Python)
 
 The project includes a fully interactive Admin Management Tool:
 
-📄 src/adminTool.py
+ src/adminTool.py
 
 The tool supports:
 
@@ -169,7 +164,7 @@ menu-driven logic
 
 SQL queries for CRUD operations
 
-📦 Installation & Setup
+📌️Installation & Setup
 1️⃣ Clone the repository
 git clone git@github.com:enase-elhaj/pda-course-enrollment-system.git
 cd pda-course-enrollment-system
@@ -189,7 +184,7 @@ SOURCE sql/load_generated_data_into_tables.sql;
 cd src
 python adminTool.py
 
-🧠 Skills Demonstrated
+📌️kills Demonstrated
 
 This project highlights:
 
@@ -205,7 +200,7 @@ Backend development (menu-driven Python application)
 
 Data engineering workflow (ETL-style loading)
 
-🔮 Future Enhancements
+📌️Future Enhancements
 
 Add a GUI (Tkinter or a web interface)
 
