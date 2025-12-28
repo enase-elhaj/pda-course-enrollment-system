@@ -166,7 +166,7 @@ SQL queries for CRUD operations
 
 📌️Installation & Setup
 1️⃣ Clone the repository
-git clone git@github.com:enase-elhaj/pda-course-enrollment-system.git
+git clone https://github.com/enase-elhaj/pda-course-enrollment-system.git
 cd pda-course-enrollment-system
 
 2️⃣ Install Python packages
